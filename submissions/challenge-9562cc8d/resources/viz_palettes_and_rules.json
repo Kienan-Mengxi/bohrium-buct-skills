@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.1",
+  "description": "Colorblind-safe palettes (high contrast on white), valid Matplotlib grayscale-distinct styles, journal column widths, and data-to-chart selection rules for scidata-pub-visualizer.",
+  "palettes": {
+    "okabe_ito": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#882255",
+      "#000000"
+    ],
+    "tol_muted": [
+      "#332288",
+      "#88CCEE",
+      "#44AA99",
+      "#117733",
+      "#999933",
+      "#DDCC77",
+      "#CC6677",
+      "#882255"
+    ]
+  },
+  "markers_cycle": ["o", "s", "^", "D", "v", "P", "X", "*"],
+  "linestyles_cycle": [
+    "-",
+    "--",
+    "-.",
+    ":",
+    [0, [5, 1]],
+    [0, [3, 1, 1, 1]]
+  ],
+  "column_widths_mm": {
+    "single": 89.0,
+    "one_half": 140.0,
+    "double": 183.0
+  },
+  "chart_decision_matrix": {
+    "group_comparison_numeric": {
+      "recommended": "box_strip_overlay",
+      "alternatives": ["violin_box_overlay", "mean_ci_dotplot"],
+      "rejected": {
+        "pie_chart": "Angle/area encoding obscures continuous distributions and sample spread.",
+        "dynamite_bar_chart": "Bar+whisker hides skewness, multimodality, outliers, and sample size."
+      }
+    },
+    "bivariate_continuous": {
+      "recommended": "scatter_with_ols_ci",
+      "alternatives": ["hexbin_density", "binned_median_iqr"],
+      "rejected": {
+        "grouped_bar_chart": "Binning continuous predictors into bars loses resolution and obscures trend linearity."
+      }
+    },
+    "multivariate_correlation": {
+      "recommended": "diverging_annotated_heatmap",
+      "alternatives": ["pair_scatter_matrix"],
+      "rejected": {
+        "radar_chart": "Radial polygon areas depend on arbitrary axis ordering and distort pairwise correlation."
+      }
+    },
+    "distribution_single": {
+      "recommended": "histogram_with_mean_median",
+      "alternatives": ["ecdf_plot", "box_strip_overlay"],
+      "rejected": {
+        "bar_mean_only": "Collapsing a distribution to a single bar obscures variance and skewness."
+      }
+    },
+    "time_series": {
+      "recommended": "line_with_markers_and_ci",
+      "alternatives": ["small_multiples_line"],
+      "rejected": {
+        "grouped_bar_chart": "Disconnected bars obscure temporal continuity, rates of change, and irregular time intervals."
+      }
+    },
+    "categorical_composition": {
+      "recommended": "sorted_horizontal_bar",
+      "alternatives": ["dot_cleveland_plot"],
+      "rejected": {
+        "pie_chart": "Human perception judges angles and wedge areas far less accurately than aligned lengths from a zero baseline."
+      }
+    }
+  }
+}

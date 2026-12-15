@@ -1,0 +1,16 @@
+{
+  "case_id": "<CASE_ID_FROM_INPUT_CASE_JSON>",
+  "status": "completed",
+  "summary": "Executed 5-stage reproducible scientific analysis pipeline (ingest -> clean -> stats -> visualize -> single-source report backfill) with checkpointing and cross-stage numeric parity verification.",
+  "pipeline_stages": [],
+  "metrics_store_file": "metrics_store.json",
+  "report_file": "analysis_report.md",
+  "cleaned_data_file": "stage2_cleaned.csv",
+  "exported_figures": ["figure_main.png", "figure_main.pdf", "figure_main.svg"],
+  "run_log_file": "pipeline_run_log.json",
+  "cross_stage_parity_verified": true,
+  "sources": [],
+  "change_records": [],
+  "uncertainty": [],
+  "limits": []
+}

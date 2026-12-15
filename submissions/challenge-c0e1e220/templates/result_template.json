@@ -1,0 +1,15 @@
+{
+  "case_id": "<CASE_ID_FROM_INPUT_CASE_JSON>",
+  "status": "completed",
+  "summary": "Audited dataset schema/missing/duplicates/outliers, verified statistical assumptions, executed design-matched descriptive and inferential tests with effect sizes, 95% CIs, and multiple-comparison corrections.",
+  "data_audit": {},
+  "descriptive_stats": {},
+  "inferential_results": [],
+  "interpretation": [],
+  "report_md": "statistical_report.md",
+  "results_json": "statistical_results.json",
+  "sources": [],
+  "change_records": [],
+  "uncertainty": [],
+  "limits": []
+}

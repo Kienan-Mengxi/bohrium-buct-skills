@@ -1,0 +1,24 @@
+{
+  "case_id": "<CASE_ID_FROM_INPUT_CASE_JSON>",
+  "status": "completed",
+  "summary": "Cleaned scientific tabular inputs strictly according to the data dictionary, unit/QC rules, and cleaning workorder without fabricating or imputing missing source values.",
+  "cleaned_files": ["cleaned_data.csv"],
+  "quality_report_json": "quality_report.json",
+  "quality_report_md": "quality_report.md",
+  "rules_file": "cleaning_rules.json",
+  "change_log_file": "change_log.jsonl",
+  "parity_verified": true,
+  "row_counts": {
+    "raw_rows": 0,
+    "duplicates_removed": 0,
+    "cleaned_rows": 0,
+    "qc_flagged_rows_in_cleaned": 0,
+    "total_change_log_entries": 0,
+    "imputed_cells": 0
+  },
+  "sources": [],
+  "change_records": [],
+  "uncertainty": [],
+  "human_confirmation_needed": [],
+  "human_confirmation_omitted_count": 0
+}

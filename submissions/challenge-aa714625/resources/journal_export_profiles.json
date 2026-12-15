@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "description": "Reference publication artwork export profiles for scientific journals. Always prioritize explicit case requirements JSON over these defaults.",
+  "unit_conversions": {
+    "mm_per_inch": 25.4,
+    "pt_per_inch": 72.0,
+    "pt_per_mm": 2.8346456693
+  },
+  "compression_aliases": {
+    "lzw": "tiff_lzw",
+    "tiff_lzw": "tiff_lzw",
+    "zip": "tiff_adobe_deflate",
+    "deflate": "tiff_adobe_deflate",
+    "adobe_deflate": "tiff_adobe_deflate",
+    "tiff_adobe_deflate": "tiff_adobe_deflate",
+    "packbits": "packbits",
+    "none": "raw",
+    "uncompressed": "raw",
+    "raw": "raw"
+  },
+  "color_mode_aliases": {
+    "rgb": "RGB",
+    "rgba": "RGBA",
+    "cmyk": "CMYK",
+    "gray": "L",
+    "grey": "L",
+    "grayscale": "L",
+    "greyscale": "L",
+    "l": "L",
+    "monochrome": "L"
+  },
+  "journal_profiles": {
+    "nature": {
+      "single_column_mm": 89,
+      "double_column_mm": 183,
+      "max_height_mm": 247,
+      "min_dpi_photo": 300,
+      "min_dpi_combo": 500,
+      "min_dpi_line": 1000,
+      "preferred_vector": ["PDF", "EPS"],
+      "preferred_raster": ["TIFF"],
+      "color_mode": "RGB",
+      "min_font_size_pt": 5.0,
+      "recommended_font_size_pt": [6.0, 7.0],
+      "min_line_width_pt": 0.25,
+      "max_file_size_mb": 30.0
+    },
+    "science": {
+      "single_column_mm": 57,
+      "one_half_column_mm": 121,
+      "double_column_mm": 184,
+      "min_dpi_photo": 300,
+      "min_dpi_line": 600,
+      "preferred_vector": ["PDF", "EPS"],
+      "preferred_raster": ["TIFF"],
+      "color_mode": "RGB",
+      "min_font_size_pt": 6.0,
+      "min_line_width_pt": 0.5,
+      "max_file_size_mb": 20.0
+    },
+    "acs": {
+      "single_column_mm": 82.55,
+      "double_column_mm": 177.8,
+      "max_height_mm": 241.3,
+      "min_dpi_photo": 300,
+      "min_dpi_combo": 600,
+      "min_dpi_line": 1200,
+      "preferred_vector": ["PDF", "EPS"],
+      "preferred_raster": ["TIFF"],
+      "color_mode": "CMYK",
+      "min_font_size_pt": 4.5,
+      "min_line_width_pt": 0.5,
+      "max_file_size_mb": 20.0
+    },
+    "elsevier": {
+      "single_column_mm": 90,
+      "one_half_column_mm": 140,
+      "double_column_mm": 190,
+      "min_dpi_photo": 300,
+      "min_dpi_combo": 500,
+      "min_dpi_line": 1000,
+      "preferred_vector": ["PDF", "EPS"],
+      "preferred_raster": ["TIFF"],
+      "color_mode": "RGB",
+      "min_font_size_pt": 7.0,
+      "min_line_width_pt": 0.5,
+      "max_file_size_mb": 25.0
+    },
+    "ieee": {
+      "single_column_mm": 88.9,
+      "double_column_mm": 181.8,
+      "min_dpi_photo": 300,
+      "min_dpi_line": 600,
+      "preferred_vector": ["PDF", "EPS"],
+      "preferred_raster": ["TIFF"],
+      "color_mode": "RGB",
+      "min_font_size_pt": 8.0,
+      "min_line_width_pt": 0.5,
+      "max_file_size_mb": 10.0
+    }
+  }
+}

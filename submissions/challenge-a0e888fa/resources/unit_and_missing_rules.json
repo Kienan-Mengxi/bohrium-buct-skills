@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.1",
+  "description": "Semantic missing-value taxonomy, Unicode/storage fault repair rules, and case-sensitive reversible scientific unit conversion table for scidata-evidence-cleaner.",
+  "missing_semantics": {
+    "below_lod": {
+      "label": "below_limit_of_detection",
+      "tokens": ["<lod", "<loq", "bdl", "nd", "n.d.", "n.d", "not detected", "below detection limit", "below lod", "未检出", "低于检出限", "未检测"],
+      "numeric_policy": "preserve_null_and_flag",
+      "never_replace_with_zero": true
+    },
+    "unreported_or_missing": {
+      "label": "missing_unreported",
+      "tokens": ["", "na", "n/a", "n.a.", "nan", "null", "none", "nil", "-", "--", "—", "–", "?", "missing", "unreported", "nr", "n.r.", "未报告", "缺失", "空"],
+      "sentinel_numbers": [-999, -9999, -999.0, -9999.0, 99999, -99999],
+      "numeric_policy": "preserve_null_and_flag"
+    },
+    "invalid_entry": {
+      "label": "invalid_or_corrupted_token",
+      "tokens": ["#n/a", "#value!", "#ref!", "#div/0!", "#name?", "err", "error", "inf", "-inf", "infinity"],
+      "numeric_policy": "preserve_null_and_flag"
+    }
+  },
+  "unicode_normalization": {
+    "strip_invisible": ["\ufeff", "\u200b", "\u200c", "\u200d", "\u2060"],
+    "space_equivalents": ["\u00a0", "\u2002", "\u2003", "\u2009", "\u202f", "\u3000"],
+    "minus_equivalents": ["\u2212", "\u2013", "\u2014", "\uff0d"],
+    "decimal_dot_equivalents": ["\uff0e"],
+    "multiply_equivalents": ["\u00d7", "\u2715", "\u22c5", "\u00b7"]
+  },
+  "unit_aliases": {
+    "mg/l": "mg/L",
+    "g/l": "g/L",
+    "kg/l": "kg/L",
+    "ug/ml": "μg/mL",
+    "µg/mL": "μg/mL",
+    "µg/ml": "μg/mL",
+    "μg/ml": "μg/mL",
+    "ug/mL": "μg/mL",
+    "ug/L": "μg/L",
+    "ug/l": "μg/L",
+    "µg/L": "μg/L",
+    "µg/l": "μg/L",
+    "μg/l": "μg/L",
+    "ng/ml": "ng/mL",
+    "ng/l": "ng/L",
+    "mg/ml": "mg/mL",
+    "mg/dl": "mg/dL",
+    "g/dl": "g/dL",
+    "ug": "μg",
+    "µg": "μg",
+    "um": "μm",
+    "µm": "μm",
+    "uL": "μL",
+    "ul": "μL",
+    "µL": "μL",
+    "µl": "μL",
+    "μl": "μL",
+    "ml": "mL",
+    "l": "L",
+    "us": "μs",
+    "µs": "μs",
+    "uM": "μM",
+    "µM": "μM",
+    "umol/L": "μmol/L",
+    "µmol/L": "μmol/L",
+    "ug/kg": "μg/kg",
+    "µg/kg": "μg/kg",
+    "ug/g": "μg/g",
+    "µg/g": "μg/g",
+    "C": "°C",
+    "degC": "°C",
+    "℃": "°C",
+    "F": "°F",
+    "degF": "°F",
+    "℉": "°F",
+    "degK": "K",
+    "m^3": "m³",
+    "m3": "m³",
+    "cm^3": "cm³",
+    "cm3": "cm³",
+    "m^2": "m²",
+    "m2": "m²",
+    "cm^2": "cm²",
+    "cm2": "cm²",
+    "mm^2": "mm²",
+    "mm2": "mm²",
+    "kg/m^3": "kg/m³",
+    "g/cm^3": "g/cm³",
+    "N/mm^2": "N/mm²",
+    "kgf/cm^2": "kgf/cm²"
+  },
+  "unit_conversions": {
+    "concentration": {
+      "canonical_base": "mg/L",
+      "factors_to_base": {
+        "kg/L": 1000000.0,
+        "g/L": 1000.0,
+        "mg/L": 1.0,
+        "μg/mL": 1.0,
+        "ppm": 1.0,
+        "μg/L": 0.001,
+        "ppb": 0.001,
+        "ng/mL": 0.001,
+        "ng/L": 0.000001,
+        "mg/mL": 1000.0,
+        "mg/dL": 10.0,
+        "g/dL": 10000.0
+      }
+    },
+    "molar_concentration": {
+      "canonical_base": "mol/L",
+      "factors_to_base": {
+        "mol/L": 1.0,
+        "M": 1.0,
+        "mmol/L": 0.001,
+        "mM": 0.001,
+        "μmol/L": 1e-6,
+        "μM": 1e-6,
+        "nmol/L": 1e-9,
+        "nM": 1e-9
+      }
+    },
+    "mass_fraction": {
+      "canonical_base": "mg/kg",
+      "factors_to_base": {
+        "wt%": 10000.0,
+        "g/kg": 1000.0,
+        "mg/g": 1000.0,
+        "mg/kg": 1.0,
+        "μg/g": 1.0,
+        "μg/kg": 0.001
+      }
+    },
+    "mass": {
+      "canonical_base": "g",
+      "factors_to_base": {
+        "t": 1000000.0,
+        "tonne": 1000000.0,
+        "kg": 1000.0,
+        "g": 1.0,
+        "mg": 0.001,
+        "μg": 1e-6,
+        "ng": 1e-9
+      }
+    },
+    "volume": {
+      "canonical_base": "L",
+      "factors_to_base": {
+        "m³": 1000.0,
+        "L": 1.0,
+        "dL": 0.1,
+        "mL": 0.001,
+        "cm³": 0.001,
+        "μL": 1e-6,
+        "nL": 1e-9
+      }
+    },
+    "length": {
+      "canonical_base": "m",
+      "factors_to_base": {
+        "km": 1000.0,
+        "m": 1.0,
+        "cm": 0.01,
+        "mm": 0.001,
+        "μm": 1e-6,
+        "nm": 1e-9
+      }
+    },
+    "area": {
+      "canonical_base": "m²",
+      "factors_to_base": {
+        "m²": 1.0,
+        "cm²": 1e-4,
+        "mm²": 1e-6
+      }
+    },
+    "density": {
+      "canonical_base": "kg/m³",
+      "factors_to_base": {
+        "kg/m³": 1.0,
+        "g/L": 1.0,
+        "mg/mL": 1.0,
+        "g/cm³": 1000.0,
+        "g/mL": 1000.0
+      }
+    },
+    "time": {
+      "canonical_base": "s",
+      "factors_to_base": {
+        "year": 31557600.0,
+        "yr": 31557600.0,
+        "month": 2629800.0,
+        "week": 604800.0,
+        "wk": 604800.0,
+        "d": 86400.0,
+        "day": 86400.0,
+        "days": 86400.0,
+        "h": 3600.0,
+        "hr": 3600.0,
+        "hour": 3600.0,
+        "hours": 3600.0,
+        "min": 60.0,
+        "s": 1.0,
+        "sec": 1.0,
+        "ms": 0.001,
+        "μs": 1e-6
+      }
+    },
+    "pressure": {
+      "canonical_base": "MPa",
+      "factors_to_base": {
+        "GPa": 1000.0,
+        "MPa": 1.0,
+        "N/mm²": 1.0,
+        "kPa": 0.001,
+        "Pa": 1e-6,
+        "mPa": 1e-9,
+        "bar": 0.1,
+        "mbar": 0.0001,
+        "atm": 0.101325,
+        "psi": 0.006894757,
+        "ksi": 6.894757,
+        "kgf/cm²": 0.0980665,
+        "Torr": 0.0001333224,
+        "mmHg": 0.0001333224
+      }
+    },
+    "energy": {
+      "canonical_base": "kJ/mol",
+      "factors_to_base": {
+        "MJ/mol": 1000.0,
+        "kJ/mol": 1.0,
+        "J/mol": 0.001,
+        "kcal/mol": 4.184,
+        "cal/mol": 0.004184,
+        "eV": 96.485332
+      }
+    },
+    "ratio_percent": {
+      "canonical_base": "%",
+      "factors_to_base": {
+        "%": 1.0,
+        "pct": 1.0,
+        "percent": 1.0,
+        "fraction": 100.0,
+        "ratio": 100.0,
+        "permille": 0.1,
+        "‰": 0.1
+      }
+    }
+  }
+}

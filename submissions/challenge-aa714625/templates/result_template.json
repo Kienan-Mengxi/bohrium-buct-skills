@@ -1,0 +1,30 @@
+{
+  "case_id": "<CASE_ID_FROM_INPUT_CASE_JSON>",
+  "status": "completed",
+  "summary": "Exported scientific artwork according to technical specifications and verified all measurable properties from the saved output file.",
+  "output_file": "<TARGET_FILE_NAME>",
+  "preflight_file": "preflight.json",
+  "preview_file": "<OPTIONAL_PREVIEW_PNG>",
+  "all_pass": true,
+  "preflight_summary": {
+    "format": "TIFF|PDF|EPS",
+    "checks_passed": 0,
+    "checks_total": 0,
+    "failed_checks": []
+  },
+  "sources": [
+    {
+      "role": "requirements_config",
+      "path": "<INPUT_REQUIREMENTS_JSON>"
+    },
+    {
+      "role": "plot_script",
+      "path": "<INPUT_PLOT_SCRIPT_PY>"
+    }
+  ],
+  "change_records": [],
+  "uncertainty": [],
+  "limits": [
+    "External commercial desktop viewers (e.g., Adobe Illustrator/Acrobat) are not executed unless explicitly available and invoked in the container."
+  ]
+}

@@ -1,5 +1,7 @@
 # Ignore downloaded raw task metadata and temporary artifacts
 tasks/
+.venv/
+review_packs/
 *.zip
 *.log
 .env

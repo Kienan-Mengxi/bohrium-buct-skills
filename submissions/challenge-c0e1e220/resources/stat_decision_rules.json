@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "description": "Statistical assumption checks, test routing policy, effect-size definitions, and anti-overclaiming rules.",
+  "alpha_default": 0.05,
+  "normality_alpha": 0.05,
+  "homoscedasticity_alpha": 0.05,
+  "min_n_for_shapiro": 3,
+  "max_n_for_shapiro": 5000,
+  "effect_size_benchmarks": {
+    "cohens_d_or_hedges_g": {"negligible": 0.2, "small": 0.5, "medium": 0.8},
+    "cliffs_delta": {"negligible": 0.147, "small": 0.33, "medium": 0.474},
+    "eta_squared": {"negligible": 0.01, "small": 0.06, "medium": 0.14},
+    "pearson_or_spearman_r": {"negligible": 0.1, "small": 0.3, "medium": 0.5},
+    "cramers_v_df1": {"negligible": 0.1, "small": 0.3, "medium": 0.5}
+  },
+  "multiple_comparison_methods": ["holm", "fdr_bh"],
+  "interpretation_guardrails": [
+    "Never state that p < 0.05 'proves' efficacy or causality; report exact p, effect size, 95% CI, and study design limits.",
+    "Never interpret a 95% confidence interval for the mean as a range covering 95% of individual observations.",
+    "Always report exact sample size n, missing count, duplicate count, and assumption test outcomes alongside every inferential result.",
+    "If group variance is zero or n < 3, refuse to run parametric tests and report the exact blocker honestly."
+  ]
+}

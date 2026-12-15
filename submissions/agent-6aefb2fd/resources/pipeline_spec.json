@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "description": "Five-stage reproducible scientific data analysis orchestration contract with checkpointing, rollback/resume, and single-source-of-truth report backfill.",
+  "stages": [
+    {"id": 1, "name": "ingest_and_align", "artifact": "stage1_ingested.csv", "manifest": "stage1_manifest.json"},
+    {"id": 2, "name": "clean_and_audit", "artifact": "stage2_cleaned.csv", "manifest": "stage2_cleaning_audit.json"},
+    {"id": 3, "name": "statistical_analysis", "artifact": "stage3_stats.json", "manifest": "metrics_store.json"},
+    {"id": 4, "name": "publication_visualization", "artifact": "figure_main.png", "manifest": "stage4_viz_manifest.json"},
+    {"id": 5, "name": "report_backfill_and_verify", "artifact": "analysis_report.md", "manifest": "pipeline_run_log.json"}
+  ],
+  "invariants": [
+    "Raw inputs are never overwritten; SHA-256 recorded in Stage 1.",
+    "No silent imputation of missing values; exact row counts tracked across every stage.",
+    "All numbers written to analysis_report.md come exclusively from metrics_store.json and are parity-checked in Stage 5.",
+    "If any stage fails, earlier stage checkpoints and an honest partial result.json remain preserved."
+  ]
+}

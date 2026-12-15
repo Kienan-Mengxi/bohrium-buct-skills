@@ -1,0 +1,15 @@
+{
+  "case_id": "<CASE_ID_FROM_INPUT_CASE_JSON>",
+  "status": "completed",
+  "summary": "Generated publication-grade scientific visualization with source-verified statistics, colorblind/grayscale-safe encoding, standalone caption, and vector + 300-DPI raster exports.",
+  "chart_recommendation": {},
+  "exported_files": [],
+  "caption_file": "figure_caption.md",
+  "manifest_file": "figure_manifest.json",
+  "plotting_script": "reproduce_figure.py",
+  "data_parity_verified": true,
+  "sources": [],
+  "change_records": [],
+  "uncertainty": [],
+  "limits": []
+}
