@@ -1,0 +1,22 @@
+{
+  "registry_version": "1.0.0",
+  "series_id": "example-series",
+  "assets": [
+    {
+      "asset_id": "asset_reactor",
+      "canonical_name": "Catalytic Reactor",
+      "aliases": ["reactor", "catalytic reactor", "催化反应器"],
+      "semantic_role": "process",
+      "source_svg": null,
+      "symbol_id": "sym_asset_reactor",
+      "inline_svg_markup": "<rect x='0' y='0' width='24' height='24' rx='4' fill='#E8F7F2' stroke='#009E73' stroke-width='1.6'/><circle cx='12' cy='12' r='5' fill='none' stroke='#009E73' stroke-width='1.5'/>",
+      "viewBox": "0 0 24 24",
+      "required_stages": ["Stage 2"]
+    }
+  ],
+  "stage_mappings": {
+    "Stage 1": {"asset_id": null, "semantic_role": "input", "required_count": 1},
+    "Stage 2": {"asset_id": "asset_reactor", "semantic_role": "process", "required_count": 1},
+    "Stage 3": {"asset_id": null, "semantic_role": "output", "required_count": 1}
+  }
+}

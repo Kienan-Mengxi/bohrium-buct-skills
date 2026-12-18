@@ -1,0 +1,23 @@
+{
+  "case_id": "<from /input/case.json>",
+  "status": "completed",
+  "mode": "svg_unified",
+  "unified_figures": [
+    {
+      "figure_id": "fig1",
+      "source_path": "/input/fig1.svg",
+      "output_svg": "/app/output/fig1_unified.svg",
+      "output_png": "/app/output/fig1_unified.png",
+      "render_backend": "cairosvg",
+      "conservation_pass": true,
+      "style_uniformity_pass": true
+    }
+  ],
+  "style_spec_path": "/app/output/style_spec.json",
+  "asset_registry_path": "/app/output/asset_registry.json",
+  "audit_report_path": "/app/output/series_audit.json",
+  "all_checks_passed": true,
+  "sources": [],
+  "uncertainty": [],
+  "change_records": []
+}

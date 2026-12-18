@@ -1,0 +1,19 @@
+{
+  "target_language": "bilingual",
+  "bilingual_order": "zh_en",
+  "font_family": null,
+  "labels": [
+    {
+      "label_id": "L1",
+      "match_id": null,
+      "occurrence_index": 0,
+      "near_xy": null,
+      "old_text": "Catalitic Reacter",
+      "en_text": "Catalytic Reactor (350 °C, 2.0 MPa)",
+      "zh_text": "催化反应器 (350 °C, 2.0 MPa)",
+      "required_qualifiers": ["350 °C", "2.0 MPa"],
+      "max_width_px": 180,
+      "roi_bbox": null
+    }
+  ]
+}

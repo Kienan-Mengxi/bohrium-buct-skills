@@ -1,0 +1,9 @@
+{
+  "footer_text": null,
+  "enable_auto_split": true,
+  "preserve_speaker_notes": true,
+  "enforce_uniform_footer": true,
+  "force_latin_font": null,
+  "force_cjk_font": null,
+  "slide_layout_overrides": {}
+}

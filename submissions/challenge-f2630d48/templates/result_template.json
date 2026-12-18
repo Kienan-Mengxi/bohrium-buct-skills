@@ -1,0 +1,24 @@
+{
+  "case_id": "<from /input/case.json>",
+  "status": "completed",
+  "mode": "svg_label_typeset",
+  "target_language": "bilingual",
+  "updated_figures": [
+    {
+      "figure_id": "fig1",
+      "source_path": "/input/fig1.svg",
+      "output_svg": "/app/output/fig1_updated.svg",
+      "output_png": "/app/output/fig1_updated.png",
+      "render_backend": "cairosvg",
+      "non_target_preserved": true,
+      "language_compliant": true,
+      "all_labels_verified": true
+    }
+  ],
+  "label_audit_json": "/app/output/label_audit.json",
+  "label_audit_md": "/app/output/label_audit.md",
+  "all_checks_passed": true,
+  "sources": [],
+  "uncertainty": [],
+  "change_records": []
+}

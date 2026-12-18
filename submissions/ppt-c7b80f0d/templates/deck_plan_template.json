@@ -1,0 +1,48 @@
+{
+  "deck_title": "Example Academic Presentation Title",
+  "audience": "conference_talk",
+  "duration_minutes": 10,
+  "target_slide_count": 5,
+  "language": "en",
+  "footer_text": null,
+  "slides": [
+    {
+      "slide_number": 1,
+      "slide_role": "title",
+      "layout_hint": "title",
+      "title": "High-Selectivity CO2 Hydrogenation over Core-Shell Cu-ZnO Catalysts",
+      "subtitle": "Author Name et al. | Source: Paper Sec. 1 (p. 1)",
+      "bullets": [],
+      "speaker_notes": "Introduce the core motivation: overcoming CO2 activation barriers while suppressing reverse water-gas shift. Transition into the industrial bottleneck on Slide 2.",
+      "evidence_refs": [
+        {
+          "paper_page": 1,
+          "section": "Title / Abstract",
+          "quote_or_metric": "CO2 hydrogenation over core-shell Cu-ZnO",
+          "attribution": "this_work"
+        }
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_role": "problem_motivation",
+      "layout_hint": "content",
+      "title": "Conventional Cu Catalysts Suffer from 35% CO Byproduct Loss",
+      "bullets": [
+        "RWGS side reaction limits methanol selectivity below 65% at 260 °C",
+        "Sintering above 280 °C degrades Cu dispersion within 24 h",
+        "Objective: stabilize Cu-ZnO interface for >85% CH3OH selectivity"
+      ],
+      "visual_type": "schematic",
+      "speaker_notes": "Emphasize that prior catalysts trade conversion for selectivity. If asked about thermodynamic equilibrium at 260 °C and 3.0 MPa, cite Section 1, p. 2.",
+      "evidence_refs": [
+        {
+          "paper_page": 2,
+          "section": "Section 1 Introduction",
+          "quote_or_metric": "below 65% at 260 °C; 24 h",
+          "attribution": "prior_work"
+        }
+      ]
+    }
+  ]
+}

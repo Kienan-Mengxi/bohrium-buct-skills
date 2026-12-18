@@ -1,0 +1,52 @@
+{
+  "version": "2.0.0",
+  "supported_ops": [
+    "update_slide_text",
+    "replace_text_preserving_style",
+    "update_notes",
+    "insert_or_replace_image",
+    "insert_table",
+    "add_slide",
+    "delete_slide",
+    "reorder_slides"
+  ],
+  "figure_policy": {
+    "original_figure_required": [
+      "microscopy",
+      "TEM",
+      "SEM",
+      "AFM",
+      "gel_blot",
+      "photograph",
+      "experimental_spectrum_bitmap"
+    ],
+    "redrawn_allowed_with_source_data": [
+      "bar_chart",
+      "line_plot",
+      "scatter_plot",
+      "ablation_table",
+      "summary_comparison"
+    ],
+    "max_aspect_distortion_pct": 1.0
+  },
+  "geometry_audit": {
+    "max_allowed_shape_iou": 0.02,
+    "canvas_tolerance_in": 0.08
+  },
+  "typography": {
+    "body_font_pt_ladder": [18, 16, 14, 13, 12],
+    "min_body_pt": 11,
+    "preferred_cjk_fonts": ["Noto Sans CJK SC", "Source Han Sans SC", "WenQuanYi Zen Hei", "Microsoft YaHei", "SimHei"]
+  },
+  "speaking_pace": {
+    "english_wpm": 130,
+    "chinese_cpm": 220,
+    "max_note_bullet_jaccard": 0.70
+  },
+  "audience_adaptation_modes": {
+    "advisor": "highlight experimental rigor, anomalies, failure modes, next-week validation plan",
+    "reviewer": "emphasize novelty delta, statistical significance, fair baselines, limitations",
+    "peers": "focus on reproducible pipeline, architecture choices, ablation takeaways",
+    "grant_panel": "frame scientific impact, feasibility milestones, quantitative targets"
+  }
+}

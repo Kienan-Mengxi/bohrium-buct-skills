@@ -1,0 +1,20 @@
+{
+  "case_id": "<from /input/case.json>",
+  "status": "completed",
+  "pptx_path": "/app/output/edited_presentation.pptx",
+  "pdf_preview_path": "/app/output/edited_presentation.pdf",
+  "png_previews": ["/app/output/previews/slide_01.png"],
+  "render_backend": "libreoffice_pdftoppm",
+  "visual_render_verified": true,
+  "structural_checks_passed": true,
+  "evidence_map_path": "/app/output/evidence_map.json",
+  "grounding_audit_path": "/app/output/grounding_audit.json",
+  "slide_diff_path": "/app/output/slide_diff.json",
+  "version_history_path": "/app/output/version_history.json",
+  "untouched_slides_preserved": true,
+  "master_preserved": true,
+  "all_checks_passed": true,
+  "sources": [],
+  "uncertainty": [],
+  "change_records": []
+}

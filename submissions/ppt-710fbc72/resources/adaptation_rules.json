@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "typography_ladder": {
+    "title_pt": [26, 24, 22, 20, 18],
+    "body_pt": [18, 16, 14, 13, 12],
+    "min_readable_body_pt": 11,
+    "min_readable_title_pt": 16,
+    "footer_pt": 9,
+    "table_header_pt": 12,
+    "table_body_pt": 11,
+    "preferred_latin_fonts": ["Calibri", "Arial", "DejaVu Sans", "Liberation Sans"],
+    "preferred_cjk_fonts": ["Microsoft YaHei", "Noto Sans CJK SC", "WenQuanYi Zen Hei", "SimHei"]
+  },
+  "overflow_policy": {
+    "auto_split_on_overflow": true,
+    "max_continuation_splits_per_slide": 4,
+    "line_height_factor": 1.32,
+    "paragraph_spacing_pt": 6.0
+  },
+  "image_policy": {
+    "lock_aspect_ratio": true,
+    "max_aspect_distortion_pct": 1.0
+  },
+  "contrast_policy": {
+    "min_wcag_aa_ratio": 4.5,
+    "default_dark_text_hex": "#1A2430",
+    "default_light_bg_hex": "#FFFFFF"
+  }
+}

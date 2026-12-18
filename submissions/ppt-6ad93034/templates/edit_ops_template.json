@@ -1,0 +1,62 @@
+{
+  "iteration_id": "rev_1",
+  "audience_mode": "reviewer",
+  "strip_existing_slides": false,
+  "operations": [
+    {
+      "op": "update_slide_text",
+      "slide_index": 2,
+      "title": "Core-Shell Confinement Raises CH3OH Selectivity to 88.4% (Table 1)",
+      "bullets": [
+        "88.4% CH3OH selectivity vs 64.2% baseline at 260 °C, 3.0 MPa",
+        "CO2 conversion maintained at 18.2% (GHSV 12000 mL/g/h)",
+        "120 h stability test shows <1.5% relative decay"
+      ],
+      "reason": "Replace verbose draft paragraph with exact numbers from Table 1 for reviewer audience",
+      "evidence_ref": "Paper Sec. 3, Table 1 (p. 5)"
+    },
+    {
+      "op": "replace_text_preserving_style",
+      "slide_index": 2,
+      "replacements": [{"old": "CH3OH", "new": "CH₃OH"}],
+      "reason": "Fix chemical formula subscript in-place without disturbing template font/color",
+      "evidence_ref": "Paper Nomenclature"
+    },
+    {
+      "op": "update_notes",
+      "slide_index": 2,
+      "speaker_notes": "Emphasize the +24.2 percentage-point selectivity gain under identical GHSV. If asked about carbon balance, cite Supplementary Note 2 (99.1% closure).",
+      "reason": "Add non-redundant talking points and Q&A evidence backup",
+      "evidence_ref": "Paper Sec. 3 & Supp. Note 2"
+    },
+    {
+      "op": "insert_or_replace_image",
+      "slide_index": 2,
+      "image_path": "/app/work/extracted_figures/fig1_tem.png",
+      "figure_provenance": "original_figure",
+      "auto_reflow_body": true,
+      "reason": "Insert original TEM micrograph with aspect-ratio lock and automatic left-column text reflow",
+      "evidence_ref": "Paper Fig. 1"
+    },
+    {
+      "op": "insert_table",
+      "slide_index": 3,
+      "csv_path": "/input/benchmark.csv",
+      "clear_placeholder": true,
+      "reason": "Bind exact benchmark numbers directly from CSV without rounding",
+      "evidence_ref": "benchmark.csv / Table 1"
+    },
+    {
+      "op": "add_slide",
+      "layout_hint": "content",
+      "title": "Limitations & Scale-Up Roadmap",
+      "bullets": [
+        "Diffusion limitation appears above 320 °C",
+        "Pellet-scale thermal management required for pilot reactor"
+      ],
+      "speaker_notes": "Transparently state the 320 °C boundary before Q&A.",
+      "reason": "Add limitations slide required for academic defense",
+      "evidence_ref": "Paper Sec. 4"
+    }
+  ]
+}

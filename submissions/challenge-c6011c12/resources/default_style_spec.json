@@ -1,0 +1,59 @@
+{
+  "spec_version": "1.0.0",
+  "name": "scifig_series_default_okabe_ito",
+  "description": "Publication-grade colorblind-safe style tokens for unified scientific diagram series.",
+  "canvas": {
+    "background": "#FFFFFF",
+    "padding_px": 24,
+    "preserve_aspect_ratio": true
+  },
+  "palette": {
+    "primary": "#0072B2",
+    "secondary": "#009E73",
+    "accent": "#D55E00",
+    "highlight": "#CC79A7",
+    "tertiary": "#56B4E9",
+    "warning": "#882255",
+    "neutral_fill": "#F4F6F9",
+    "neutral_stroke": "#2B3A4A",
+    "text_primary": "#1A2430",
+    "text_muted": "#4A5568",
+    "connector": "#2B3A4A",
+    "grid": "#D9E2EC"
+  },
+  "semantic_roles": {
+    "input": {"fill": "#E6F2FA", "stroke": "#0072B2", "text": "#1A2430"},
+    "process": {"fill": "#E8F7F2", "stroke": "#009E73", "text": "#1A2430"},
+    "decision": {"fill": "#FDF0E8", "stroke": "#D55E00", "text": "#1A2430"},
+    "output": {"fill": "#F8ECF3", "stroke": "#CC79A7", "text": "#1A2430"},
+    "module": {"fill": "#F4F6F9", "stroke": "#2B3A4A", "text": "#1A2430"},
+    "highlight": {"fill": "#FFF4E5", "stroke": "#882255", "text": "#1A2430"}
+  },
+  "typography": {
+    "font_family_latin": "DejaVu Sans, Arial, Helvetica, sans-serif",
+    "font_family_cjk": "Noto Sans CJK SC, WenQuanYi Zen Hei, Microsoft YaHei, SimHei, DejaVu Sans, sans-serif",
+    "title_px": 16,
+    "subtitle_px": 13,
+    "node_label_px": 12,
+    "annotation_px": 10,
+    "min_legible_px": 8,
+    "font_weight_title": "700",
+    "font_weight_body": "400"
+  },
+  "strokes": {
+    "node_stroke_width": 1.6,
+    "connector_stroke_width": 1.5,
+    "frame_stroke_width": 1.2,
+    "min_stroke_width": 0.75,
+    "corner_radius_px": 6.0,
+    "arrow_marker_id": "scifig-arrow-unified",
+    "arrow_size_px": 8
+  },
+  "conservation_rules": {
+    "preserve_text_tokens": true,
+    "preserve_node_count": true,
+    "preserve_edge_count": true,
+    "preserve_layout_orientation": true,
+    "allow_color_remapping": true
+  }
+}

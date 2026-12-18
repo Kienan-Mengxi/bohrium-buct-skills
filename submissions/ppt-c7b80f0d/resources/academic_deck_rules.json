@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "narrative_roles": [
+    "title",
+    "problem_motivation",
+    "method_framework",
+    "experiment_setup",
+    "key_results",
+    "ablation_or_comparison",
+    "limitations_and_conclusion"
+  ],
+  "mandatory_core_roles": ["title", "problem_motivation", "method_framework", "key_results", "limitations_and_conclusion"],
+  "density_limits": {
+    "max_bullets_per_slide": 5,
+    "max_chars_per_bullet_en": 135,
+    "max_chars_per_bullet_zh": 55,
+    "max_words_per_slide_en": 110,
+    "max_note_overlap_jaccard": 0.65
+  },
+  "typography": {
+    "title_font_pt_ladder": [26, 24, 22, 20, 18],
+    "body_font_pt_ladder": [18, 16, 14, 13, 12],
+    "min_body_pt": 11,
+    "min_title_pt": 16,
+    "caption_pt": 10,
+    "preferred_latin_fonts": ["Calibri", "Arial", "DejaVu Sans", "Liberation Sans"],
+    "preferred_cjk_fonts": ["Microsoft YaHei", "Noto Sans CJK SC", "WenQuanYi Zen Hei", "SimHei"]
+  },
+  "audience_profiles": {
+    "conference_talk": {"default_minutes": 12, "slides_per_min": 0.85, "focus": "crisp novelty, key quantitative results, limitations"},
+    "group_meeting": {"default_minutes": 20, "slides_per_min": 0.75, "focus": "methodological detail, ablations, error analysis"},
+    "thesis_defense": {"default_minutes": 25, "slides_per_min": 0.80, "focus": "research gap, full methodology, validation, contributions"},
+    "grant_or_review": {"default_minutes": 10, "slides_per_min": 0.80, "focus": "impact, feasibility, quantitative milestones"}
+  }
+}

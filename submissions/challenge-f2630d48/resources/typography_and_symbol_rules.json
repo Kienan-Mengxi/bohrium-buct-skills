@@ -1,0 +1,50 @@
+{
+  "version": "2.0.0",
+  "language_policies": {
+    "en": {
+      "allow_cjk_in_targets": false,
+      "require_latin_in_targets": true,
+      "description": "English-only output; strictly forbids translating labels to Chinese even when task prompt is in Chinese."
+    },
+    "zh": {
+      "allow_cjk_in_targets": true,
+      "require_cjk_if_expected": true,
+      "description": "Chinese output preserving embedded scientific units, chemical formulas, and Greek/math symbols."
+    },
+    "bilingual": {
+      "allow_cjk_in_targets": true,
+      "require_cjk_if_expected": true,
+      "require_latin_if_expected": true,
+      "default_order": "zh_en",
+      "secondary_scale": 0.86,
+      "description": "Stacked Chinese + English bilingual typesetting with balanced visual hierarchy."
+    }
+  },
+  "typography": {
+    "font_family_en": "DejaVu Sans, Arial, Helvetica, sans-serif",
+    "font_family_zh": "Noto Sans CJK SC, WenQuanYi Zen Hei, Microsoft YaHei, SimHei, DejaVu Sans, sans-serif",
+    "font_family_bilingual": "Noto Sans CJK SC, Microsoft YaHei, DejaVu Sans, Arial, sans-serif",
+    "min_legible_px": 8.0,
+    "line_height_ratio": 1.24,
+    "cjk_char_width_em": 1.0,
+    "latin_upper_width_em": 0.64,
+    "latin_lower_width_em": 0.52,
+    "digit_width_em": 0.56,
+    "space_width_em": 0.30
+  },
+  "protected_unit_patterns": [
+    "\\d+(?:\\.\\d+)?\\s*(?:×|x)\\s*10(?:[⁻\\-]?\\d+|[⁰¹²³⁴⁵⁶⁷⁸⁹]+)(?:\\s*(?:μmol|µmol|mmol|mol|mg|μg|µg|kg|g|mL|μL|µL|L|MPa|kPa|GPa|Pa|nm|μm|µm|mm|cm|m|eV|keV|Hz|kHz|MHz|GHz|W|Ω|Å|s|min|h|K)(?:[·/](?:[A-Za-z0-9μµ°²³⁴⁵⁶⁷⁸⁹⁻¹⁻²⁻³]+))*)?(?![A-Za-zμµ])",
+    "\\d+(?:\\.\\d+)?\\s*(?:μmol|µmol|mmol|mol|mg/mL|μg/mL|µg/mL|mg/kg|g/L|mmol/L|mol/L|mA/cm²|mA/cm2|W/m²|W/m2|m/s|wt%|vol%|°C|GPa|MPa|kPa|Pa|keV|eV|GHz|MHz|kHz|Hz|mL|μL|µL|μM|µM|mM|nM|nm|μm|µm|mm|cm|min|Ω|Å|%|K|h|s)(?:[·/](?:[A-Za-z0-9μµ°²³⁴⁵⁶⁷⁸⁹⁻¹⁻²⁻³]+))*(?![A-Za-zμµ])",
+    "±\\s*\\d+(?:\\.\\d+)?(?:\\s*(?:%|°C|MPa|kPa|nm|μm|µm|mm|cm|mL|mg/mL|μM|µM|mM|s|min|h|K)(?![A-Za-zμµ]))?",
+    "(?<![A-Za-z])[pPnN]\\s*[<>≤≥=]\\s*\\d+(?:\\.\\d+)?(?![A-Za-z0-9.%°μµ])"
+  ],
+  "ascii_symbol_warnings": [
+    {"id": "ascii_degC", "pattern": "\\bdegC\\b", "preferred": "°C"},
+    {"id": "ascii_plusminus", "pattern": "\\+-", "preferred": "±"},
+    {"id": "ascii_uM", "pattern": "\\buM\\b", "preferred": "μM"},
+    {"id": "ascii_umol", "pattern": "\\bumol\\b", "preferred": "μmol"},
+    {"id": "ascii_um", "pattern": "\\bum\\b", "preferred": "μm"},
+    {"id": "ascii_CO2", "pattern": "\\bCO2\\b", "preferred": "CO₂"},
+    {"id": "ascii_H2O", "pattern": "\\bH2O\\b", "preferred": "H₂O"}
+  ]
+}
